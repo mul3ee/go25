@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    color: black;
+    cursor: pointer;
+    font-family: "Segoe UI";
+}
+body{ background-color: white;
+    text-align: center;}
+:root{ --globe:1.4em}    
+
+
+.navigation{
+
+    background-color: #f7f9fd;
+    width: 100vw;
+    height: 8vh;
+    border-bottom: 2px solid whitesmoke;
+  
+}
+
+.navigation ul { 
+    gap: 1.8vw;
+    list-style: none;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding-top: 10px;    
+}
+
+h1{  font-size: var(--globe);
+    font-weight: bold;
+   }
+
+ p{
+    font-size: var(--globe);
+ }  
+
+ button{ width:25vw;
+    height: 7vh;
+    font-size: 1.5em;
+    color: white;
+    margin-top: 5px;
+
+border-radius: 10px;
+    background-image: linear-gradient(to right, #628aff, #001e79);
+    
+ }
+
+ progress{ width:39vh;
+height: 1.8vw;
+margin-bottom: 2px;}
+
+footer
+{
+    background-color:  #abc7ff;
+    width: 100vw;
+    height: 12vh;
+    color: black;
+    padding-top: 18px;
+    font-size: 10px;
+    margin-top: 65px;
+
+
+}
+
+
+
